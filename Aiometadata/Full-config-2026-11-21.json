@@ -1,0 +1,5637 @@
+{
+  "version": "4.1.0",
+  "exportedAt": "2026-11-21T19:59:19.386Z",
+  "config": {
+    "language": "ar-SA",
+    "addonName": "",
+    "includeAdult": false,
+    "blurThumbs": false,
+    "showPrefix": false,
+    "showMetaProviderAttribution": false,
+    "castCount": 5,
+    "displayAgeRating": false,
+    "showDisabledCatalogs": false,
+    "sfw": true,
+    "hideUnreleasedDigital": false,
+    "hideUnreleasedDigitalSearch": false,
+    "hideUnreleasedShows": false,
+    "hideUnreleasedShowsSearch": false,
+    "hideWatchedTrakt": false,
+    "hideWatchedAnilist": false,
+    "hideWatchedMdblist": false,
+    "providers": {
+      "movie": "tmdb",
+      "series": "tvdb",
+      "anime": "mal",
+      "anime_id_provider": "imdb",
+      "forceAnimeForDetectedImdb": false
+    },
+    "artProviders": {
+      "movie": {
+        "poster": "tmdb",
+        "background": "tmdb",
+        "logo": "tmdb"
+      },
+      "series": {
+        "poster": "tmdb",
+        "background": "tmdb",
+        "logo": "tmdb"
+      },
+      "anime": {
+        "poster": "tmdb",
+        "background": "tmdb",
+        "logo": "tmdb"
+      },
+      "englishArtOnly": false,
+      "originalLangFallback": false
+    },
+    "tvdbSeasonType": "default",
+    "mal": {
+      "skipFiller": false,
+      "skipRecap": false,
+      "allowEpisodeMarking": false,
+      "useImdbIdForCatalogAndSearch": false
+    },
+    "tmdb": {
+      "scrapeImdb": true,
+      "forceLatinCastNames": true
+    },
+    "apiKeys": {
+      "gemini": "AIzaSyA9Rmv8gwZ52axXCpYIB1gf7Jdlk9Ym184",
+      "tmdb": "1d7b5e73530a76b4a7f82304e605d066",
+      "tvdb": "e49bcf71-5f69-47ca-adb8-6eb60b56ec8a",
+      "fanart": "",
+      "rpdb": "t0-free-rpdb",
+      "topPoster": "TP-xOmHYcoVjuOVML0AY8o3F5oYdjM1euVP",
+      "mdblist": "nderkya4yzjlqihmir37fasj9",
+      "openrouter": "",
+      "publicmetadb": "",
+      "trakt": "2b8f93332db88f38b5b564ea9fd5d1f127f4d63bf517a2efe9984a94a12ec8f1",
+      "simkl": "548c1e5ab18fa0e3ea9960560f0f42988fb8146e30db07f9f476a984f16c48d8",
+      "addonVersion": "2.3.0",
+      "hasBuiltInTvdb": true,
+      "hasBuiltInTmdb": true,
+      "catalogTTL": 86400,
+      "simklTrendingPageSizeOptions": [
+        50,
+        100
+      ],
+      "traktSearchEnabled": true,
+      "customDescriptionBlurb": "<div style='margin:16px auto;max-width:820px;border:1px solid #1f1f23;background:#000;min-height:175px;display:flex;align-items:center;justify-content:center;border-radius:16px;overflow:hidden;position:relative;'><div style='position:absolute;inset:0;background:url(https://meteorfortheweebs.midnightignite.me/logo.png?v=2118cbc8c8589771) 85% 30%/60% no-repeat;filter:grayscale(1) brightness(0.55);opacity:0.22;'></div><div style='position:absolute;inset:0;background:linear-gradient(90deg,#000 30%,rgba(0,0,0,0.6) 65%,rgba(0,0,0,0.35) 100%);'></div><div style='position:relative;text-align:center;padding:26px 32px;'><div style='font-size:1.9rem;font-weight:900;letter-spacing:0.06em;color:#fff;line-height:1;margin-bottom:10px;'>METEOR</div><div style='display:flex;align-items:center;justify-content:center;gap:10px;font-size:0.76rem;margin-bottom:8px;'><span style='color:#46d369;font-weight:700;'>98% Match</span><span style='color:#a3a3a8;'>2026</span><span style='border:1px solid #4d4d55;color:#a3a3a8;font-size:0.62rem;padding:0 5px;border-radius:2px;'>HD</span><span style='border:1px solid #4d4d55;color:#a3a3a8;font-size:0.62rem;padding:0 5px;border-radius:2px;'>ANIME</span></div><div style='font-size:0.83rem;color:#c9c9cf;line-height:1.5;margin-bottom:14px;max-width:480px;margin-left:auto;margin-right:auto;'>Conservative, franchise-aware matching across Kitsu, AniList, MAL and AniDB.</div><div style='display:flex;gap:10px;flex-wrap:wrap;justify-content:center;'><a href='https://meteorfortheweebs.midnightignite.me/configure' target='_blank' style='display:inline-block;background:#fff;color:#000;font-size:0.8rem;font-weight:700;padding:8px 22px;border-radius:4px;text-decoration:none;'>&#9654;&#65038;&nbsp; Configure</a><a href='https://ko-fi.com/midnightignite' target='_blank' style='display:inline-block;background:rgba(109,109,110,0.4);color:#fff;font-size:0.8rem;font-weight:700;padding:8px 22px;border-radius:4px;text-decoration:none;'>&#9825;&nbsp; Donate</a></div></div></div>"
+    },
+    "posterRatingProvider": "custom",
+    "usePosterProxy": false,
+    "mdblistWatchTracking": false,
+    "anilistWatchTracking": false,
+    "simklWatchTracking": false,
+    "traktWatchTracking": true,
+    "publicmetadbWatchTracking": false,
+    "enableRatingPostersForLibrary": true,
+    "showRateMeButton": false,
+    "ageRating": "None",
+    "searchEnabled": true,
+    "sessionId": "",
+    "catalogSetupComplete": true,
+    "timezone": "UTC",
+    "catalogs": [
+      {
+        "id": "mdblist.86934",
+        "type": "movie",
+        "name": "⚡ Latest",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 200,
+          "author": "snoak",
+          "url": "https://mdblist.com/lists/snoak/latest-movies-digital-release",
+          "mediatype": "movie"
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "mdblist.2194",
+        "type": "series",
+        "name": "⚡ Latest",
+        "enabled": true,
+        "showInHome": true,
+        "source": "mdblist",
+        "sort": "default",
+        "order": "asc",
+        "cacheTTL": 86400,
+        "genreSelection": "standard",
+        "enableRatingPosters": true,
+        "metadata": {
+          "itemCount": 300,
+          "author": "garycrawfordgc",
+          "url": "https://mdblist.com/lists/garycrawfordgc/latest-tv-shows",
+          "mediatype": "show"
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "tmdb.top",
+        "name": "🏆 Popular",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": true
+      },
+      {
+        "id": "tmdb.top",
+        "name": "🏆 Popular",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": true
+      },
+      {
+        "id": "tmdb.trending",
+        "name": "🔥 Trending",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": true
+      },
+      {
+        "id": "tmdb.trending",
+        "name": "🔥 Trending",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": true
+      },
+      {
+        "id": "tmdb.top_rated",
+        "name": "⭐ Top Rated",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": true
+      },
+      {
+        "id": "tmdb.top_rated",
+        "name": "⭐ Top Rated",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": true
+      },
+      {
+        "id": "tmdb.airing_today",
+        "name": "📅 Airing Today",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": false
+      },
+      {
+        "id": "tmdb.year",
+        "name": "⌚ By Year",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": false
+      },
+      {
+        "id": "tmdb.year",
+        "name": "⌚ By Year",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": false
+      },
+      {
+        "id": "tmdb.language",
+        "name": "🌐 By Language",
+        "sort": "default",
+        "type": "movie",
+        "order": "asc",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": false
+      },
+      {
+        "id": "tmdb.language",
+        "name": "🌐 By Language",
+        "sort": "default",
+        "type": "series",
+        "order": "asc",
+        "source": "tmdb",
+        "enabled": true,
+        "showInHome": false
+      },
+      {
+        "id": "tmdb.discover.movie.theme.k-drama",
+        "type": "movie",
+        "name": "🎭 K-Drama",
+        "enabled": true,
+        "showInHome": true,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "18",
+              "with_original_language": "ko",
+              "with_origin_country": "KR",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 K-Drama",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 18,
+                  "label": "Drama"
+                }
+              ],
+              "originalLanguage": "ko",
+              "originCountry": "KR",
+              "voteCountMin": 50
+            }
+          }
+        },
+        "displayType": "movie"
+      },
+      {
+        "id": "tmdb.discover.series.theme.k-drama",
+        "type": "series",
+        "name": "🎭 K-Drama ⭐ Top Rated",
+        "enabled": true,
+        "showInHome": true,
+        "source": "tmdb",
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=vote_average.desc&include_adult=false&with_genres=18&with_original_language=ko&with_origin_country=KR&with_status=0%7C3%7C4%7C5&vote_count.gte=25",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "vote_average.desc",
+              "include_adult": false,
+              "with_genres": "18",
+              "with_original_language": "ko",
+              "with_origin_country": "KR",
+              "with_status": "0|3|4|5",
+              "vote_count.gte": 25
+            },
+            "formState": {
+              "catalogName": "🎭 K-Drama ⭐ Top Rated",
+              "discoverSource": "tmdb",
+              "sortBy": "vote_average.desc",
+              "cacheTTL": null,
+              "catalogType": "series",
+              "includeGenres": [
+                {
+                  "id": 18,
+                  "label": "Drama"
+                }
+              ],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "ko",
+              "originCountry": "KR",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                0,
+                10
+              ],
+              "voteCountMin": 25,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "",
+              "primaryReleaseTo": "",
+              "movieDatePreset": "clear",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.k_drama_copy.mugz508w",
+        "type": "series",
+        "name": "🎭 K-Drama ⚡ Latest",
+        "enabled": true,
+        "showInHome": true,
+        "source": "tmdb",
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=first_air_date.desc&include_adult=false&with_genres=18&with_original_language=ko&with_origin_country=KR&with_status=0%7C3%7C4%7C5&vote_count.gte=50",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "first_air_date.desc",
+              "include_adult": false,
+              "with_genres": "18",
+              "with_original_language": "ko",
+              "with_origin_country": "KR",
+              "with_status": "0|3|4|5",
+              "vote_count.gte": 50
+            },
+            "formState": {
+              "catalogName": "🎭 K-Drama ⚡ Latest",
+              "discoverSource": "tmdb",
+              "sortBy": "first_air_date.desc",
+              "cacheTTL": null,
+              "catalogType": "series",
+              "includeGenres": [
+                {
+                  "id": 18,
+                  "label": "Drama"
+                }
+              ],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "ko",
+              "originCountry": "KR",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                0,
+                10
+              ],
+              "voteCountMin": 50,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "",
+              "primaryReleaseTo": "",
+              "movieDatePreset": "clear",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "tmdb.discover.movie.mubi_copy.mp6tz5px",
+        "type": "series",
+        "name": "🎬 Mubi",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&watch_region=US&with_watch_providers=11%7C201&with_watch_monetization_types=flatrate%7Cfree%7Cads%7Crent%7Cbuy&with_status=0%7C3%7C4%7C5&vote_count.gte=10",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "11|201",
+              "with_watch_monetization_types": "flatrate|free|ads|rent|buy",
+              "with_status": "0|3|4|5",
+              "vote_count.gte": 10
+            },
+            "formState": {
+              "catalogName": "🎬 Mubi",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 11,
+                  "label": "MUBI"
+                },
+                {
+                  "id": 201,
+                  "label": "MUBI Amazon Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                0,
+                10
+              ],
+              "voteCountMin": 10,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "",
+              "primaryReleaseTo": "",
+              "movieDatePreset": "clear",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.brtitbox_copy.mp6ty9gt",
+        "type": "movie",
+        "name": "🎬 Mubi",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&watch_region=US&with_watch_providers=11%7C201&with_watch_monetization_types=flatrate%7Cfree%7Cads%7Crent%7Cbuy&with_release_type=4%7C5%7C6&release_date.lte=2026-05-15&vote_count.gte=10",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "11|201",
+              "with_watch_monetization_types": "flatrate|free|ads|rent|buy",
+              "with_release_type": "4|5|6",
+              "release_date.lte": "__tmdb_date__:today:to",
+              "vote_count.gte": 10
+            },
+            "formState": {
+              "catalogName": "🎬 Mubi",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 11,
+                  "label": "MUBI"
+                },
+                {
+                  "id": 201,
+                  "label": "MUBI Amazon Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                0,
+                10
+              ],
+              "voteCountMin": 10,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "",
+              "primaryReleaseTo": "",
+              "movieDatePreset": "clear",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.brtitbox_copy.mp6scj07",
+        "type": "series",
+        "name": "🎬 Brtitbox",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&watch_region=US&with_watch_providers=1852%7C151%7C197&with_watch_monetization_types=flatrate%7Cfree%7Cads%7Crent%7Cbuy&with_status=0%7C3%7C4%7C5&vote_count.gte=10",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "1852|151|197",
+              "with_watch_monetization_types": "flatrate|free|ads|rent|buy",
+              "with_status": "0|3|4|5",
+              "vote_count.gte": 10
+            },
+            "formState": {
+              "catalogName": "🎬 Brtitbox",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 1852,
+                  "label": "Britbox Apple TV Channel "
+                },
+                {
+                  "id": 151,
+                  "label": "BritBox"
+                },
+                {
+                  "id": 197,
+                  "label": "BritBox Amazon Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                0,
+                10
+              ],
+              "voteCountMin": 10,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "",
+              "primaryReleaseTo": "",
+              "movieDatePreset": "clear",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        },
+        "displayType": "series"
+      },
+      {
+        "id": "tmdb.discover.movie.shudder_copy.mp6sb6cg",
+        "type": "movie",
+        "name": "🎬 Brtitbox",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&watch_region=US&with_watch_providers=1852%7C151%7C197&with_watch_monetization_types=flatrate%7Cfree%7Cads%7Crent%7Cbuy&with_release_type=4%7C5%7C6&release_date.lte=2026-05-15&vote_count.gte=10",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "1852|151|197",
+              "with_watch_monetization_types": "flatrate|free|ads|rent|buy",
+              "with_release_type": "4|5|6",
+              "release_date.lte": "__tmdb_date__:today:to",
+              "vote_count.gte": 10
+            },
+            "formState": {
+              "catalogName": "🎬 Brtitbox",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 1852,
+                  "label": "Britbox Apple TV Channel "
+                },
+                {
+                  "id": 151,
+                  "label": "BritBox"
+                },
+                {
+                  "id": 197,
+                  "label": "BritBox Amazon Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                0,
+                10
+              ],
+              "voteCountMin": 10,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "",
+              "primaryReleaseTo": "",
+              "movieDatePreset": "clear",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.streaming.netflix",
+        "type": "movie",
+        "name": "🎬 Netflix",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "8|1796|175",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎬 Netflix",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 8,
+                  "label": "Netflix"
+                },
+                {
+                  "id": 1796,
+                  "label": "Netflix Standard with Ads"
+                },
+                {
+                  "id": 175,
+                  "label": "Netflix Kids"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.streaming.netflix",
+        "type": "series",
+        "name": "🎬 Netflix",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "8|1796|175",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎬 Netflix",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 8,
+                  "label": "Netflix"
+                },
+                {
+                  "id": 1796,
+                  "label": "Netflix Standard with Ads"
+                },
+                {
+                  "id": 175,
+                  "label": "Netflix Kids"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.streaming.disney-plus",
+        "type": "movie",
+        "name": "🎬 Disney Plus",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&watch_region=GB&with_watch_providers=337&with_watch_monetization_types=flatrate%7Cfree%7Cads%7Crent%7Cbuy&with_release_type=4%7C5%7C6&release_date.lte=2026-05-15&vote_count.gte=50",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "GB",
+              "with_watch_providers": "337",
+              "with_watch_monetization_types": "flatrate|free|ads|rent|buy",
+              "with_release_type": "4|5|6",
+              "release_date.lte": "__tmdb_date__:today:to",
+              "vote_count.gte": 50
+            },
+            "formState": {
+              "catalogName": "🎬 Disney Plus",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "GB",
+              "watchProviders": [
+                {
+                  "id": 337,
+                  "label": "Disney Plus"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                0,
+                10
+              ],
+              "voteCountMin": 50,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "",
+              "primaryReleaseTo": "",
+              "movieDatePreset": "clear",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.streaming.disney-plus",
+        "type": "series",
+        "name": "🎬 Disney Plus",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&watch_region=GB&with_watch_providers=337&with_watch_monetization_types=flatrate%7Cfree%7Cads%7Crent%7Cbuy&with_status=0%7C3%7C4%7C5&vote_count.gte=25",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "GB",
+              "with_watch_providers": "337",
+              "with_watch_monetization_types": "flatrate|free|ads|rent|buy",
+              "with_status": "0|3|4|5",
+              "vote_count.gte": 25
+            },
+            "formState": {
+              "catalogName": "🎬 Disney Plus",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "GB",
+              "watchProviders": [
+                {
+                  "id": 337,
+                  "label": "Disney Plus"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                0,
+                10
+              ],
+              "voteCountMin": 25,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "",
+              "primaryReleaseTo": "",
+              "movieDatePreset": "clear",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.streaming.prime-video",
+        "type": "movie",
+        "name": "🎬 Prime Video",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "9|613|2100",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎬 Prime Video",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 9,
+                  "label": "Amazon Prime Video"
+                },
+                {
+                  "id": 613,
+                  "label": "Amazon Prime Video Free with Ads"
+                },
+                {
+                  "id": 2100,
+                  "label": "Amazon Prime Video with Ads"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.streaming.prime-video",
+        "type": "series",
+        "name": "🎬 Prime Video",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "9|613|2100",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎬 Prime Video",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 9,
+                  "label": "Amazon Prime Video"
+                },
+                {
+                  "id": 613,
+                  "label": "Amazon Prime Video Free with Ads"
+                },
+                {
+                  "id": 2100,
+                  "label": "Amazon Prime Video with Ads"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.streaming.apple-tv",
+        "type": "movie",
+        "name": "🎬 Apple TV",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "350|2243",
+              "vote_count.gte": 25,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎬 Apple TV",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 350,
+                  "label": "Apple TV"
+                },
+                {
+                  "id": 2243,
+                  "label": "Apple TV Amazon Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.streaming.apple-tv",
+        "type": "series",
+        "name": "🎬 Apple TV",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "350|2243",
+              "vote_count.gte": 10,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎬 Apple TV",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 350,
+                  "label": "Apple TV"
+                },
+                {
+                  "id": 2243,
+                  "label": "Apple TV Amazon Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 10
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.streaming.hbo-max",
+        "type": "movie",
+        "name": "🎬 HBO Max",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "1899|1825",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎬 HBO Max",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 1899,
+                  "label": "HBO Max"
+                },
+                {
+                  "id": 1825,
+                  "label": "HBO Max Amazon Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.streaming.hbo-max",
+        "type": "series",
+        "name": "🎬 HBO Max",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "1899|1825",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎬 HBO Max",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 1899,
+                  "label": "HBO Max"
+                },
+                {
+                  "id": 1825,
+                  "label": "HBO Max Amazon Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.streaming.hulu",
+        "type": "movie",
+        "name": "🎬 Hulu",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "15",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎬 Hulu",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 15,
+                  "label": "Hulu"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.streaming.hulu",
+        "type": "series",
+        "name": "🎬 Hulu",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "15",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎬 Hulu",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 15,
+                  "label": "Hulu"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.streaming.paramount-plus",
+        "type": "movie",
+        "name": "🎬 Paramount Plus",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "2303|2616|582|633",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎬 Paramount Plus",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 2303,
+                  "label": "Paramount Plus Premium"
+                },
+                {
+                  "id": 2616,
+                  "label": "Paramount Plus Essential"
+                },
+                {
+                  "id": 582,
+                  "label": "Paramount+ Amazon Channel"
+                },
+                {
+                  "id": 633,
+                  "label": "Paramount+ Roku Premium Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.streaming.paramount-plus",
+        "type": "series",
+        "name": "🎬 Paramount Plus",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "2303|2616|582|633|1853",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎬 Paramount Plus",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 2303,
+                  "label": "Paramount Plus Premium"
+                },
+                {
+                  "id": 2616,
+                  "label": "Paramount Plus Essential"
+                },
+                {
+                  "id": 582,
+                  "label": "Paramount+ Amazon Channel"
+                },
+                {
+                  "id": 633,
+                  "label": "Paramount+ Roku Premium Channel"
+                },
+                {
+                  "id": 1853,
+                  "label": "Paramount Plus Apple TV Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.streaming.peacock",
+        "type": "movie",
+        "name": "🎬 Peacock",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "386|387",
+              "vote_count.gte": 25,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎬 Peacock",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 386,
+                  "label": "Peacock Premium"
+                },
+                {
+                  "id": 387,
+                  "label": "Peacock Premium Plus"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.streaming.peacock",
+        "type": "series",
+        "name": "🎬 Peacock",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "386|387",
+              "vote_count.gte": 10,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎬 Peacock",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 386,
+                  "label": "Peacock Premium"
+                },
+                {
+                  "id": 387,
+                  "label": "Peacock Premium Plus"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 10
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.streaming.discovery-plus",
+        "type": "movie",
+        "name": "🎬 Discovery Plus",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "520|584",
+              "vote_count.gte": 0,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎬 Discovery Plus",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 520,
+                  "label": "Discovery +"
+                },
+                {
+                  "id": 584,
+                  "label": "Discovery+ Amazon Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 0
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.streaming.discovery-plus",
+        "type": "series",
+        "name": "🎬 Discovery Plus",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "520|584",
+              "vote_count.gte": 0,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎬 Discovery Plus",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 520,
+                  "label": "Discovery +"
+                },
+                {
+                  "id": 584,
+                  "label": "Discovery+ Amazon Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 0
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.streaming.curiosity-stream",
+        "type": "movie",
+        "name": "🎬 Curiosity Stream",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "190|603|2060",
+              "vote_count.gte": 0,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎬 Curiosity Stream",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 190,
+                  "label": "Curiosity Stream"
+                },
+                {
+                  "id": 603,
+                  "label": "CuriosityStream Amazon Channel"
+                },
+                {
+                  "id": 2060,
+                  "label": "CuriosityStream Apple TV Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 0
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.streaming.curiosity-stream",
+        "type": "series",
+        "name": "🎬 Curiosity Stream",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "190|603|2060",
+              "vote_count.gte": 0,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎬 Curiosity Stream",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 190,
+                  "label": "Curiosity Stream"
+                },
+                {
+                  "id": 603,
+                  "label": "CuriosityStream Amazon Channel"
+                },
+                {
+                  "id": 2060,
+                  "label": "CuriosityStream Apple TV Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 0
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.streaming.starz",
+        "type": "movie",
+        "name": "🎬 Starz",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "43|1794|1855|634",
+              "vote_count.gte": 25,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎬 Starz",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 43,
+                  "label": "Starz"
+                },
+                {
+                  "id": 1794,
+                  "label": "Starz Amazon Channel"
+                },
+                {
+                  "id": 1855,
+                  "label": "Starz Apple TV Channel"
+                },
+                {
+                  "id": 634,
+                  "label": "Starz Roku Premium Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.streaming.starz",
+        "type": "series",
+        "name": "🎬 Starz",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "watch_region": "US",
+              "with_watch_providers": "43|1794|1855|634",
+              "vote_count.gte": 10,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎬 Starz",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "watchRegion": "US",
+              "watchProviders": [
+                {
+                  "id": 43,
+                  "label": "Starz"
+                },
+                {
+                  "id": 1794,
+                  "label": "Starz Amazon Channel"
+                },
+                {
+                  "id": 1855,
+                  "label": "Starz Apple TV Channel"
+                },
+                {
+                  "id": 634,
+                  "label": "Starz Roku Premium Channel"
+                }
+              ],
+              "providerJoinMode": "or",
+              "voteCountMin": 10
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.action",
+        "type": "movie",
+        "name": "🎭 Action",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "28",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Action",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 28,
+                  "label": "Action"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.adventure",
+        "type": "movie",
+        "name": "🎭 Adventure",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "12",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Adventure",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 12,
+                  "label": "Adventure"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.genres.action-adventure",
+        "type": "series",
+        "name": "🎭 Action & Adventure",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "10759",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎭 Action & Adventure",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 10759,
+                  "label": "Action & Adventure"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.animation",
+        "type": "movie",
+        "name": "🎭 Animation",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "16",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Animation",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 16,
+                  "label": "Animation"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.genres.animation",
+        "type": "series",
+        "name": "🎭 Animation",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "16",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎭 Animation",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 16,
+                  "label": "Animation"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.comedy",
+        "type": "movie",
+        "name": "🎭 Comedy",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "35",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Comedy",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 35,
+                  "label": "Comedy"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.genres.comedy",
+        "type": "series",
+        "name": "🎭 Comedy",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "35",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎭 Comedy",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 35,
+                  "label": "Comedy"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.crime",
+        "type": "movie",
+        "name": "🎭 Crime",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "80",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Crime",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 80,
+                  "label": "Crime"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.genres.crime",
+        "type": "series",
+        "name": "🎭 Crime",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "80",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎭 Crime",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 80,
+                  "label": "Crime"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.documentary",
+        "type": "movie",
+        "name": "🎭 Documentary",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "99",
+              "vote_count.gte": 25,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Documentary",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 99,
+                  "label": "Documentary"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.genres.documentary",
+        "type": "series",
+        "name": "🎭 Documentary",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "99",
+              "vote_count.gte": 10,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎭 Documentary",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 99,
+                  "label": "Documentary"
+                }
+              ],
+              "voteCountMin": 10
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.drama",
+        "type": "movie",
+        "name": "🎭 Drama",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "18",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Drama",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 18,
+                  "label": "Drama"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.genres.drama",
+        "type": "series",
+        "name": "🎭 Drama",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "18",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎭 Drama",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 18,
+                  "label": "Drama"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.family",
+        "type": "movie",
+        "name": "🎭 Family",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "10751",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Family",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 10751,
+                  "label": "Family"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.genres.family",
+        "type": "series",
+        "name": "🎭 Family",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "10751",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎭 Family",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 10751,
+                  "label": "Family"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.fantasy",
+        "type": "movie",
+        "name": "🎭 Fantasy",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "14",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Fantasy",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 14,
+                  "label": "Fantasy"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.history",
+        "type": "movie",
+        "name": "🎭 History",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "36",
+              "vote_count.gte": 25,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 History",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 36,
+                  "label": "History"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.horror",
+        "type": "movie",
+        "name": "🎭 Horror",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "27",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Horror",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 27,
+                  "label": "Horror"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.genres.kids",
+        "type": "series",
+        "name": "🎭 Kids",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "10762",
+              "vote_count.gte": 10,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎭 Kids",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 10762,
+                  "label": "Kids"
+                }
+              ],
+              "voteCountMin": 10
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.music",
+        "type": "movie",
+        "name": "🎭 Music",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "10402",
+              "vote_count.gte": 25,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Music",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 10402,
+                  "label": "Music"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.mystery",
+        "type": "movie",
+        "name": "🎭 Mystery",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "9648",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Mystery",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 9648,
+                  "label": "Mystery"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.genres.mystery",
+        "type": "series",
+        "name": "🎭 Mystery",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "9648",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎭 Mystery",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 9648,
+                  "label": "Mystery"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.romance",
+        "type": "movie",
+        "name": "🎭 Romance",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "10749",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Romance",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 10749,
+                  "label": "Romance"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.science-fiction",
+        "type": "movie",
+        "name": "🎭 Science Fiction",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "878",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Science Fiction",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 878,
+                  "label": "Science Fiction"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.genres.sci-fi-fantasy",
+        "type": "series",
+        "name": "🎭 Sci-Fi & Fantasy",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "10765",
+              "vote_count.gte": 25,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎭 Sci-Fi & Fantasy",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 10765,
+                  "label": "Sci-Fi & Fantasy"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.thriller",
+        "type": "movie",
+        "name": "🎭 Thriller",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "53",
+              "vote_count.gte": 50,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Thriller",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 53,
+                  "label": "Thriller"
+                }
+              ],
+              "voteCountMin": 50
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.war",
+        "type": "movie",
+        "name": "🎭 War",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "10752",
+              "vote_count.gte": 25,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 War",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 10752,
+                  "label": "War"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.genres.war-politics",
+        "type": "series",
+        "name": "🎭 War & Politics",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "10768",
+              "vote_count.gte": 10,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎭 War & Politics",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 10768,
+                  "label": "War & Politics"
+                }
+              ],
+              "voteCountMin": 10
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.genres.western",
+        "type": "movie",
+        "name": "🎭 Western",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "37",
+              "vote_count.gte": 25,
+              "with_release_type": "4|5|6"
+            },
+            "formState": {
+              "catalogName": "🎭 Western",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "movie",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 37,
+                  "label": "Western"
+                }
+              ],
+              "voteCountMin": 25
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.genres.western",
+        "type": "series",
+        "name": "🎭 Western",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "metadata": {
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_genres": "37",
+              "vote_count.gte": 10,
+              "with_status": "0|3|4|5"
+            },
+            "formState": {
+              "catalogName": "🎭 Western",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "catalogType": "series",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "includeGenres": [
+                {
+                  "id": 37,
+                  "label": "Western"
+                }
+              ],
+              "voteCountMin": 10
+            }
+          }
+        }
+      },
+      {
+        "id": "flixpatrol.netflix.us.movie",
+        "type": "movie",
+        "name": "Top 10 Movies on Netflix (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.netflix.us.series",
+        "type": "series",
+        "name": "Top 10 TV Shows on Netflix (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.apple-tv.us.movie",
+        "type": "movie",
+        "name": "Top 10 Movies on Apple TV+ (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.apple-tv.us.series",
+        "type": "series",
+        "name": "Top 10 TV Shows on Apple TV+ (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.disney.us.movie",
+        "type": "movie",
+        "name": "Top 10 Movies on Disney+ (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.disney.us.series",
+        "type": "series",
+        "name": "Top 10 TV Shows on Disney+ (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.amazon-prime.us.movie",
+        "type": "movie",
+        "name": "Top 10 Movies on Prime Video (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.amazon-prime.us.series",
+        "type": "series",
+        "name": "Top 10 TV Shows on Prime Video (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.paramount.us.movie",
+        "type": "movie",
+        "name": "Top 10 Movies on Paramount+ (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.paramount.us.series",
+        "type": "series",
+        "name": "Top 10 TV Shows on Paramount+ (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.1950s_copy.mp87opwm",
+        "type": "movie",
+        "name": "🎥 2026",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&vote_average.gte=5&primary_release_date.gte=2026-01-01&primary_release_date.lte=2026-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "vote_average.gte": 5,
+              "primary_release_date.gte": "2026-01-01",
+              "primary_release_date.lte": "2026-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2026",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": false,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "withoutWatchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2026-01-01",
+              "primaryReleaseTo": "2026-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.2026_copy.mp87qqpo",
+        "type": "series",
+        "name": "🎥 2026",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&with_status=0%7C3%7C4%7C5&vote_average.gte=5&first_air_date.gte=2026-01-01&first_air_date.lte=2026-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_status": "0|3|4|5",
+              "vote_average.gte": 5,
+              "first_air_date.gte": "__tmdb_date__:this_year:from",
+              "first_air_date.lte": "__tmdb_date__:this_year:to"
+            },
+            "formState": {
+              "catalogName": "🎥 2026",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2026-01-01",
+              "primaryReleaseTo": "2026-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "2026-01-01",
+              "firstAirTo": "2026-12-31",
+              "seriesDatePreset": "this_year",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.2026_copy.mp88ufly",
+        "type": "movie",
+        "name": "🎥 2025",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&vote_average.gte=5&primary_release_date.gte=2025-01-01&primary_release_date.lte=2025-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "vote_average.gte": 5,
+              "primary_release_date.gte": "2025-01-01",
+              "primary_release_date.lte": "2025-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2025",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": false,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "withoutWatchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2025-01-01",
+              "primaryReleaseTo": "2025-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.2026_copy.mp88uhv0",
+        "type": "series",
+        "name": "🎥 2025",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&with_status=0%7C3%7C4%7C5&vote_average.gte=5&first_air_date.gte=2025-01-01&first_air_date.lte=2025-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_status": "0|3|4|5",
+              "vote_average.gte": 5,
+              "first_air_date.gte": "2025-01-01",
+              "first_air_date.lte": "2025-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2025",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2026-01-01",
+              "primaryReleaseTo": "2026-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "2025-01-01",
+              "firstAirTo": "2025-12-31",
+              "seriesDatePreset": "custom",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.2025_copy.mp88wprt",
+        "type": "series",
+        "name": "🎥 2024",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&with_status=0%7C3%7C4%7C5&vote_average.gte=5&first_air_date.gte=2024-01-01&first_air_date.lte=2024-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_status": "0|3|4|5",
+              "vote_average.gte": 5,
+              "first_air_date.gte": "2024-01-01",
+              "first_air_date.lte": "2024-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2024",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2026-01-01",
+              "primaryReleaseTo": "2026-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "2024-01-01",
+              "firstAirTo": "2024-12-31",
+              "seriesDatePreset": "custom",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.2024_copy.mp88xy1f",
+        "type": "movie",
+        "name": "🎥 2023",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&vote_average.gte=5&primary_release_date.gte=2023-01-01&primary_release_date.lte=2023-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "vote_average.gte": 5,
+              "primary_release_date.gte": "2023-01-01",
+              "primary_release_date.lte": "2023-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2023",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": false,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "withoutWatchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2023-01-01",
+              "primaryReleaseTo": "2023-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.2024_copy.mp88xzrp",
+        "type": "series",
+        "name": "🎥 2023",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&with_status=0%7C3%7C4%7C5&vote_average.gte=5&first_air_date.gte=2023-01-01&first_air_date.lte=2023-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_status": "0|3|4|5",
+              "vote_average.gte": 5,
+              "first_air_date.gte": "2023-01-01",
+              "first_air_date.lte": "2023-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2023",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2026-01-01",
+              "primaryReleaseTo": "2026-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "2023-01-01",
+              "firstAirTo": "2023-12-31",
+              "seriesDatePreset": "custom",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.2023_copy.mp88yv4w",
+        "type": "series",
+        "name": "🎥 2022",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&with_status=0%7C3%7C4%7C5&vote_average.gte=5&first_air_date.gte=2022-01-01&first_air_date.lte=2022-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_status": "0|3|4|5",
+              "vote_average.gte": 5,
+              "first_air_date.gte": "2022-01-01",
+              "first_air_date.lte": "2022-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2022",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2026-01-01",
+              "primaryReleaseTo": "2026-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "2022-01-01",
+              "firstAirTo": "2022-12-31",
+              "seriesDatePreset": "custom",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.2022_copy.mp890bmq",
+        "type": "movie",
+        "name": "🎥 2021",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&vote_average.gte=5&primary_release_date.gte=2021-01-01&primary_release_date.lte=2021-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "vote_average.gte": 5,
+              "primary_release_date.gte": "2021-01-01",
+              "primary_release_date.lte": "2021-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2021",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": false,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "withoutWatchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2021-01-01",
+              "primaryReleaseTo": "2021-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.2022_copy.mp890di3",
+        "type": "series",
+        "name": "🎥 2021",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&with_status=0%7C3%7C4%7C5&vote_average.gte=5&first_air_date.gte=2021-01-01&first_air_date.lte=2021-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_status": "0|3|4|5",
+              "vote_average.gte": 5,
+              "first_air_date.gte": "2021-01-01",
+              "first_air_date.lte": "2021-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2021",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2026-01-01",
+              "primaryReleaseTo": "2026-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "2021-01-01",
+              "firstAirTo": "2021-12-31",
+              "seriesDatePreset": "custom",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.2021_copy.mp891slw",
+        "type": "movie",
+        "name": "🎥 2020",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&vote_average.gte=5&primary_release_date.gte=2020-01-01&primary_release_date.lte=2020-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "vote_average.gte": 5,
+              "primary_release_date.gte": "2020-01-01",
+              "primary_release_date.lte": "2020-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2020",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": false,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "withoutWatchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2020-01-01",
+              "primaryReleaseTo": "2020-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.2021_copy.mp891uco",
+        "type": "series",
+        "name": "🎥 2020",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&with_status=0%7C3%7C4%7C5&vote_average.gte=5&first_air_date.gte=2020-01-01&first_air_date.lte=2020-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_status": "0|3|4|5",
+              "vote_average.gte": 5,
+              "first_air_date.gte": "2020-01-01",
+              "first_air_date.lte": "2020-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2020",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2026-01-01",
+              "primaryReleaseTo": "2026-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "2020-01-01",
+              "firstAirTo": "2020-12-31",
+              "seriesDatePreset": "custom",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.2020_copy.mp892vp8",
+        "type": "movie",
+        "name": "🎥 2019",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&vote_average.gte=5&primary_release_date.gte=2019-01-01&primary_release_date.lte=2019-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "vote_average.gte": 5,
+              "primary_release_date.gte": "2019-01-01",
+              "primary_release_date.lte": "2019-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2019",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": false,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "withoutWatchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2019-01-01",
+              "primaryReleaseTo": "2019-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.2020_copy.mp892x8k",
+        "type": "series",
+        "name": "🎥 2019",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&with_status=0%7C3%7C4%7C5&vote_average.gte=5&first_air_date.gte=2019-01-01&first_air_date.lte=2019-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_status": "0|3|4|5",
+              "vote_average.gte": 5,
+              "first_air_date.gte": "2019-01-01",
+              "first_air_date.lte": "2019-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2019",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "tmdbTvStatuses": [
+                "0",
+                "3",
+                "4",
+                "5"
+              ],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "withoutWatchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2026-01-01",
+              "primaryReleaseTo": "2026-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "2019-01-01",
+              "firstAirTo": "2019-12-31",
+              "seriesDatePreset": "custom",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.2019_copy.mp893rpw",
+        "type": "movie",
+        "name": "🎥 2018",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&vote_average.gte=5&primary_release_date.gte=2018-01-01&primary_release_date.lte=2018-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "vote_average.gte": 5,
+              "primary_release_date.gte": "2018-01-01",
+              "primary_release_date.lte": "2018-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2018",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": false,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "withoutWatchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2018-01-01",
+              "primaryReleaseTo": "2018-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.2019_copy.mp893tf3",
+        "type": "series",
+        "name": "🎥 2018",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&with_status=0%7C3%7C4%7C5&vote_average.gte=5&first_air_date.gte=2018-01-01&first_air_date.lte=2018-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_status": "0|3|4|5",
+              "vote_average.gte": 5,
+              "first_air_date.gte": "2018-01-01",
+              "first_air_date.lte": "2018-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2018",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2026-01-01",
+              "primaryReleaseTo": "2026-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "2018-01-01",
+              "firstAirTo": "2018-12-31",
+              "seriesDatePreset": "custom",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.2018_copy.mugz02wg",
+        "type": "movie",
+        "name": "🎥 2017",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&vote_average.gte=5&primary_release_date.gte=2017-01-01&primary_release_date.lte=2017-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "vote_average.gte": 5,
+              "primary_release_date.gte": "2017-01-01",
+              "primary_release_date.lte": "2017-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2017",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": false,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "withoutWatchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2017-01-01",
+              "primaryReleaseTo": "2017-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.series.2018_copy.mugz1cnv",
+        "type": "series",
+        "name": "🎥 2017",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (tv)",
+          "url": "https://www.themoviedb.org/discover/tv?sort_by=popularity.desc&include_adult=false&with_status=0%7C3%7C4%7C5&vote_average.gte=5&first_air_date.gte=2017-01-01&first_air_date.lte=2017-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "tv",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "with_status": "0|3|4|5",
+              "vote_average.gte": 5,
+              "first_air_date.gte": "2017-01-01",
+              "first_air_date.lte": "2017-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2017",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "series",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": true,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2026-01-01",
+              "primaryReleaseTo": "2026-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "2017-01-01",
+              "firstAirTo": "2017-12-31",
+              "seriesDatePreset": "custom",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "flixpatrol.hbo-max.us.movie",
+        "type": "movie",
+        "name": "Top 10 Movies on HBO Max (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.hbo-max.us.series",
+        "type": "series",
+        "name": "Top 10 TV Shows on HBO Max (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.hulu.us.movie",
+        "type": "movie",
+        "name": "Top 10 Movies on Hulu (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.hulu.us.series",
+        "type": "series",
+        "name": "Top 10 TV Shows on Hulu (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.peacock.us.movie",
+        "type": "movie",
+        "name": "Top 10 Movies on Peacock (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.peacock.us.series",
+        "type": "series",
+        "name": "Top 10 TV Shows on Peacock (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.starz.us.movie",
+        "type": "movie",
+        "name": "Top 10 Movies on Starz (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "flixpatrol.starz.us.series",
+        "type": "series",
+        "name": "Top 10 TV Shows on Starz (United States)",
+        "enabled": true,
+        "showInHome": false,
+        "source": "flixpatrol",
+        "enableRatingPosters": true,
+        "metadata": {
+          "countrySlug": "united-states"
+        }
+      },
+      {
+        "id": "streaming.nfx",
+        "name": "Netflix (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.nfx",
+        "name": "Netflix (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.nfk",
+        "name": "Netflix Kids (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.nfk",
+        "name": "Netflix Kids (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.hbm",
+        "name": "HBO Max (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.hbm",
+        "name": "HBO Max (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.dnp",
+        "name": "Disney+ (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.dnp",
+        "name": "Disney+ (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.amp",
+        "name": "Prime Video (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.amp",
+        "name": "Prime Video (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.atp",
+        "name": "Apple TV+ (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.atp",
+        "name": "Apple TV+ (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.pmp",
+        "name": "Paramount+ (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.pmp",
+        "name": "Paramount+ (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.pcp",
+        "name": "Peacock Premium (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.pcp",
+        "name": "Peacock Premium (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.hlu",
+        "name": "Hulu (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.hlu",
+        "name": "Hulu (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.cts",
+        "name": "Curiosity Stream (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.cts",
+        "name": "Curiosity Stream (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.mgl",
+        "name": "MagellanTV (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.mgl",
+        "name": "MagellanTV (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.cru",
+        "name": "Crunchyroll (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.cru",
+        "name": "Crunchyroll (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.hay",
+        "name": "Hayu (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.hay",
+        "name": "Hayu (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.clv",
+        "name": "Clarovideo (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.clv",
+        "name": "Clarovideo (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.gop",
+        "name": "Globoplay (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.gop",
+        "name": "Globoplay (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.hst",
+        "name": "JioHotstar (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.hst",
+        "name": "JioHotstar (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.slv",
+        "name": "Sony Liv (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.slv",
+        "name": "Sony Liv (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.zee",
+        "name": "Zee5 (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.zee",
+        "name": "Zee5 (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.nlz",
+        "name": "NLZIET (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.nlz",
+        "name": "NLZIET (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.vil",
+        "name": "Videoland (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.vil",
+        "name": "Videoland (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.sst",
+        "name": "SkyShowtime (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.sst",
+        "name": "SkyShowtime (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.sky",
+        "name": "Sky Go (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.sky",
+        "name": "Sky Go (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.wow",
+        "name": "WOW (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.wow",
+        "name": "WOW (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.blv",
+        "name": "BluTV (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.blv",
+        "name": "BluTV (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.cpd",
+        "name": "Canal+ (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.cpd",
+        "name": "Canal+ (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.crv",
+        "name": "Crave (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.crv",
+        "name": "Crave (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.dpe",
+        "name": "Discovery+ (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.dpe",
+        "name": "Discovery+ (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.bet",
+        "name": "Bet+ (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.bet",
+        "name": "Bet+ (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.mub",
+        "name": "MUBI (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.mub",
+        "name": "MUBI (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.sta",
+        "name": "Starz (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.sta",
+        "name": "Starz (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.crc",
+        "name": "Criterion Channel (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.crc",
+        "name": "Criterion Channel (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.hid",
+        "name": "HIDIVE (Movies)",
+        "type": "movie",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "streaming.hid",
+        "name": "HIDIVE (Series)",
+        "type": "series",
+        "source": "streaming",
+        "enabled": false,
+        "showInHome": false
+      },
+      {
+        "id": "tmdb.collection.125570",
+        "type": "movie",
+        "name": "300",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "125570",
+          "listName": "300 Collection",
+          "itemCount": 2,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/125570"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.1069584",
+        "type": "movie",
+        "name": "Gladiator",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "1069584",
+          "listName": "مجموعة : المجالد",
+          "description": "\"المجالد\" حاز على العديد من الجوائز والترشيحات، بما في ذلك جائزة الأوسكار لأفضل فيلم عام 2000، وكذلك جائزة أفضل ممثل لراسل كرو. الفيلم يُعتبر واحدًا من الأفلام الناجحة جداً من الناحية التجارية والفنية، وهو محبوب من قبل الجمهور والنقاد على حد سواء.",
+          "itemCount": 3,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/1069584"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.404609",
+        "type": "movie",
+        "name": "John Wick",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "404609",
+          "listName": "مجموعة : جون ويك",
+          "description": "\"جون ويك\" هو فيلم أمريكي من نوع نوير جديد وإثارة وإثارة ابتكره كاتب السيناريو ديريك كولستاد. يقوم نجم الفيلم كيانو ريفز بدور جون ويك، وهو قاتل محترف متقاعد يسعى للانتقام لقتل الكلب الذي أهدته له زوجته المتوفاة مؤخرًا، ولسرقة سيارته القديمة.",
+          "itemCount": 4,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/404609"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.523855",
+        "type": "movie",
+        "name": "The Equalizer",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "523855",
+          "listName": "The Equalizer Collection",
+          "itemCount": 3,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/523855"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.1570",
+        "type": "movie",
+        "name": "Die Hard",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "1570",
+          "listName": "Die Hard Collection",
+          "description": "سلسلة أفلام أكشن تتمحور حول شخصية جون ماكلين، وهو محقق شرطة في مدينة نيويورك يجد نفسه يقاتل مجموعة من الإرهابيين في كل فيلم.",
+          "itemCount": 5,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/1570"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.14890",
+        "type": "movie",
+        "name": "Bad Boys",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "14890",
+          "listName": "Bad Boys Collection",
+          "description": "سلسلة أفلام تدور حول ثنائي الشرطة مايك لوري وماركوس بورنيت، حيث يقومان بتفجير الأشياء ومطاردات السيارات المجنونة. ينجزان المهمة، لكن بثمن باهظ.",
+          "itemCount": 4,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/14890"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.9485",
+        "type": "movie",
+        "name": "Fast & Furious",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "9485",
+          "listName": "مجموعة \"السرعة والغضب\"",
+          "description": "سلسلة أفلام الحركة تدور حول سباقات الشوارع والسرقات غير القانونية.",
+          "itemCount": 12,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/9485"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.403374",
+        "type": "movie",
+        "name": "Jack Reacher",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "403374",
+          "listName": "Jack Reacher Collection",
+          "itemCount": 2,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/403374"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.1129084",
+        "type": "movie",
+        "name": "Nobody",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "1129084",
+          "listName": "مجموعة نكرة",
+          "description": "سلسلة أفلام إثارة وحركة من بطولة بوب أودينكيرك.",
+          "itemCount": 2,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/1129084"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.531330",
+        "type": "movie",
+        "name": "Top Gun",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "531330",
+          "listName": "مجموعة : السلاح الأمثل",
+          "description": "توب غان (بالإنجليزية: Top Gun) هو مسلسل درامي أمريكي متعدد الوسائط يستند إلى مقال بعنوان \"Top Guns\" بقلم إيهود يوناي عام 1983، والذي تم تحويله إلى فيلم عام 1986 الذي يحمل نفس الاسم، والذي كتبه جيم كاش وجاك إيبس جونيور.",
+          "itemCount": 3,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/531330"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.70068",
+        "type": "movie",
+        "name": "Ip Man",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "70068",
+          "listName": "مجموعة : ييب مان",
+          "itemCount": 4,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/70068"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.5039",
+        "type": "movie",
+        "name": "Rambo",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "5039",
+          "listName": "Rambo Collection",
+          "itemCount": 5,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/5039"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.87096",
+        "type": "movie",
+        "name": "Avatar",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "87096",
+          "listName": "مجموعة أفاتار",
+          "description": "تروي مجموعة أفاتار قصة عالم باندورا، الذي يسكنه سكان نافي الأصليون، البشر. يُرسل البطل الرئيسي، جيك سولي (سام وورثينجتون)، إلى باندورا كأفاتار - مزيج من البشر والنافي. خلال مهمته، يكتشف جيك جمال عالم النافي وتعقيده، ويُكوّن صلةً وطيدةً بسكان الكوكب. تُركز المجموعة على الصراع بين البشر والنافي، والنضال لإنقاذ عالم باندورا.",
+          "itemCount": 5,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/87096"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.531241",
+        "type": "movie",
+        "name": "Spider-Man",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "531241",
+          "listName": "مجموعة الرجل العنكبوت (المنتقمون)",
+          "description": "مجموعة أفلام تروي قصة \"بيتر باركر\" وهو يخوض غمار المراهقة ويتحمل مسؤوليات كونه \"سبايدرمان\" في عالم مليء بالأبطال الخارقين. وبينما يواجه \"بيتر\" تهديدات متزايدة التعقيد، عليه أن يواجه عواقب خياراته ويتعلم المعنى الحقيقي للبطولة في هذا الكون الفسيح.",
+          "itemCount": 4,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/531241"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.422834",
+        "type": "movie",
+        "name": "Ant-Man",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "422834",
+          "listName": "مجموعة الرجل النملة",
+          "description": "سلسلة أفلام أبطال خارقين مستوحاة من شخصية الرجل النملة في قصص مارفل المصورة، وهي جزء من عالم مارفل السينمائي. تدور أحداث السلسلة حول سكوت لانغ، وهو مجرم سابق سرق بدلة تمكنه من تغيير حجمه. اكتشف هانك بيم، الرجل النملة الأصلي، الجسيمات دون الذرية التي تجعل هذا التحول ممكنًا. يتولى هانك تدريب سكوت ليصبح البطل الخارق.",
+          "itemCount": 3,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/422834"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.948485",
+        "type": "movie",
+        "name": "Batman",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "948485",
+          "listName": "مجموعة : باتمان",
+          "description": "عندما يبدأ قاتل متسلسل سادي بقتل شخصيات سياسية رئيسية في جوثام، يضطر باتمان إلى التحقيق في الفساد الخفي في المدينة والتشكيك في تورط عائلته.",
+          "itemCount": 2,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/948485"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.263",
+        "type": "movie",
+        "name": "The Dark Knight",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "263",
+          "listName": "مجموعة : فارس الظلام",
+          "description": "سلسلة أفلام خارقة مستوحاة من شخصية باتمان من دي سي كوميكس.  تدور أحداث الفيلم حول بروس واين، الملياردير الذي كرّس حياته لمحاربة الجريمة في منزله بمدينة جوثام، بصفته حارسًا ملثمًا يعرف باسم باتمان.",
+          "itemCount": 3,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/263"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.529892",
+        "type": "movie",
+        "name": "Black Panther",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "529892",
+          "listName": "مجموعة بلاك بانثر",
+          "description": "واكاندا، بعاصمتها التي تهيمن عليها ناطحات السحاب الحديثة، دولة متقدمة تقنيًا في أفريقيا، معزولة عن العالم الخارجي، وتتظاهر بأنها دولة فقيرة من دول العالم الثالث. بفضل اصطدام نيزك وما نتج عنه من مصدر للمعادن الخام، وهو معدن الفايبرانيوم الوحيد في المنطقة، تستطيع هذه الدولة الأفريقية أن تُخفي نفسها عن العالم الخارجي تحت غطاء تمويهي ضخم. ولأن مصدر التقدم هذا قد يُسبب دمارًا هائلًا إذا وقع في الأيدي الخطأ، فقد اختار قادة واكاندا الأوائل العزلة، التي لا تزال قائمة حتى اليوم.",
+          "itemCount": 3,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/529892"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.collection.131296",
+        "type": "movie",
+        "name": "Thor",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "enableRatingPosters": true,
+        "metadata": {
+          "listId": "131296",
+          "listName": "مجموعة ثور",
+          "description": "سلسلة أفلام أبطال خارقين مقتبسة من شخصية ثور في القصص المصورة التي تحمل الاسم نفسه، والتي نشرتها مارفل كوميكس، وهي جزء من عالم مارفل السينمائي. تدور أحداث السلسلة حول ثور، ولي عهد أسغارد.",
+          "itemCount": 4,
+          "sortDirection": "asc",
+          "hideUnreleased": true,
+          "url": "https://www.themoviedb.org/collection/131296"
+        },
+        "displayType": "Collection"
+      },
+      {
+        "id": "tmdb.discover.movie.2023_copy.mp88ytj5",
+        "type": "movie",
+        "name": "🎥 2022",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&vote_average.gte=5&primary_release_date.gte=2022-01-01&primary_release_date.lte=2022-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "vote_average.gte": 5,
+              "primary_release_date.gte": "2022-01-01",
+              "primary_release_date.lte": "2022-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2022",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": false,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "withoutWatchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2022-01-01",
+              "primaryReleaseTo": "2022-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      },
+      {
+        "id": "tmdb.discover.movie.2025_copy.mp88wo44",
+        "type": "movie",
+        "name": "🎥 2024",
+        "enabled": true,
+        "showInHome": false,
+        "source": "tmdb",
+        "cacheTTL": 86400,
+        "metadata": {
+          "description": "TMDB Discover (movie)",
+          "url": "https://www.themoviedb.org/discover/movie?sort_by=popularity.desc&include_adult=false&vote_average.gte=5&primary_release_date.gte=2024-01-01&primary_release_date.lte=2024-12-31",
+          "discover": {
+            "version": 2,
+            "source": "tmdb",
+            "mediaType": "movie",
+            "params": {
+              "sort_by": "popularity.desc",
+              "include_adult": false,
+              "vote_average.gte": 5,
+              "primary_release_date.gte": "2024-01-01",
+              "primary_release_date.lte": "2024-12-31"
+            },
+            "formState": {
+              "catalogName": "🎥 2024",
+              "discoverSource": "tmdb",
+              "sortBy": "popularity.desc",
+              "cacheTTL": 86400,
+              "catalogType": "movie",
+              "includeGenres": [],
+              "excludeGenres": [],
+              "genreJoinMode": "or",
+              "originalLanguage": "",
+              "originCountry": "",
+              "certificationCountry": "",
+              "certificationValue": "",
+              "certificationMode": "exact",
+              "includeAdult": false,
+              "releasedOnly": false,
+              "tmdbTvStatuses": [],
+              "tmdbMovieReleaseTypes": [],
+              "tmdbTvTypes": [],
+              "selectedPeople": [],
+              "peopleJoinMode": "or",
+              "withCompanies": [],
+              "withoutCompanies": [],
+              "companyJoinMode": "or",
+              "withNetworks": [],
+              "withKeywords": [],
+              "withoutKeywords": [],
+              "keywordJoinMode": "or",
+              "watchRegion": "",
+              "watchProviders": [],
+              "withoutWatchProviders": [],
+              "providerJoinMode": "or",
+              "voteAverageRange": [
+                5,
+                10
+              ],
+              "voteCountMin": 0,
+              "runtimeRange": [
+                0,
+                400
+              ],
+              "primaryReleaseFrom": "2024-01-01",
+              "primaryReleaseTo": "2024-12-31",
+              "movieDatePreset": "custom",
+              "firstAirFrom": "",
+              "firstAirTo": "",
+              "seriesDatePreset": "clear",
+              "airDateFrom": "",
+              "airDateTo": "",
+              "airDatePreset": "clear",
+              "releaseRegion": ""
+            }
+          }
+        }
+      }
+    ],
+    "search": {
+      "enabled": true,
+      "ai_enabled": true,
+      "ai_provider": "gemini",
+      "ai_model": "gemini-3.1-flash-lite-preview",
+      "providers": {
+        "movie": "tmdb.search",
+        "series": "tvdb.search",
+        "anime_movie": "mal.search.movie",
+        "anime_series": "mal.search.series",
+        "people_search_movie": "tmdb.people.search",
+        "people_search_series": "tmdb.people.search"
+      },
+      "engineEnabled": {
+        "tmdb.search": true,
+        "tvdb.search": true,
+        "tvdb.collections.search": true,
+        "tvmaze.search": true,
+        "trakt.search": true,
+        "mdblist.search": true,
+        "people_search_movie": true,
+        "people_search_series": true,
+        "mal.search.movie": false,
+        "mal.search.series": false,
+        "gemini.search": true
+      },
+      "searchNames": {},
+      "searchOrder": [
+        "movie",
+        "series",
+        "tvdb.collections.search",
+        "gemini.search",
+        "anime_series",
+        "anime_movie",
+        "people_search_movie",
+        "people_search_series"
+      ]
+    },
+    "streaming": [],
+    "customPosterUrlPattern": "https://extendedratings.com/poster/{id}?config=amineblss&v=08235b31",
+    "customBackgroundUrlPattern": "https://extendedratings.com/backdrop/{id}?config=aminebl&v=fb53c7dc",
+    "customLogoUrlPattern": "",
+    "lastModified": 1795268080292,
+    "configVersion": 1795268080293,
+    "configHash": "84805d473b0b54a4",
+    "hideStremioCatalogs": true,
+    "customLandscapeUrlPattern": "",
+    "customThumbnailUrlPattern": ""
+  },
+  "metadata": {
+    "apiKeysExcluded": false,
+    "totalCatalogs": 193,
+    "enabledCatalogs": 129
+  }
+}
